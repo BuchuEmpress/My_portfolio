@@ -4,6 +4,7 @@ A responsive, multi-page portfolio website showcasing skills, projects, and prof
 
 ## 📁 Project Structure
 ## 📁 Project Structure
+```
 portfolio-website/
 ├── index.html              # Homepage with hero section
 ├── about.html              # About page with bio and skills
@@ -19,7 +20,7 @@ portfolio-website/
 │   ├── profile/          # Profile photos and headshots
 │   └── projects/         # Project screenshots and images
 └── README.md             # This file
-
+```
 ## 🚀 Features
 
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
