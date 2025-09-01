@@ -3,7 +3,7 @@
 A responsive, multi-page portfolio website showcasing skills, projects, and professional information. Built with HTML5, CSS3, and JavaScript as a learning project.
 
 ## 📁 Project Structure
-## 📁 Project Structure
+
 ```
 portfolio-website/
 ├── index.html              # Homepage with hero section
